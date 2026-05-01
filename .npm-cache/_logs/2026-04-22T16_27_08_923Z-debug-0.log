@@ -1,0 +1,112 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.17.1
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/arpit/Desktop/tryReel/.npmrc
+5 silly config load:file:/Users/arpit/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--no-audit" "--no-fund" "--registry" "http://registry.npmjs.org"
+9 verbose logfile logs-max:10 dir:/Users/arpit/Desktop/tryReel/.npm-cache/_logs/2026-04-22T16_27_08_923Z-
+10 verbose logfile /Users/arpit/Desktop/tryReel/.npm-cache/_logs/2026-04-22T16_27_08_923Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest next@latest
+15 silly packumentCache full:http://registry.npmjs.org/next cache-miss
+16 http fetch GET http://registry.npmjs.org/next attempt 1 failed with ENOTFOUND
+17 http fetch GET http://registry.npmjs.org/next attempt 2 failed with ENOTFOUND
+18 http fetch GET http://registry.npmjs.org/next attempt 3 failed with ENOTFOUND
+19 silly fetch manifest react@latest
+20 silly packumentCache full:http://registry.npmjs.org/react cache-miss
+21 http fetch GET http://registry.npmjs.org/react attempt 1 failed with ENOTFOUND
+22 http fetch GET http://registry.npmjs.org/react attempt 2 failed with ENOTFOUND
+23 http fetch GET http://registry.npmjs.org/react attempt 3 failed with ENOTFOUND
+24 silly fetch manifest react-dom@latest
+25 silly packumentCache full:http://registry.npmjs.org/react-dom cache-miss
+26 http fetch GET http://registry.npmjs.org/react-dom attempt 1 failed with ENOTFOUND
+27 http fetch GET http://registry.npmjs.org/react-dom attempt 2 failed with ENOTFOUND
+28 http fetch GET http://registry.npmjs.org/react-dom attempt 3 failed with ENOTFOUND
+29 silly fetch manifest framer-motion@latest
+30 silly packumentCache full:http://registry.npmjs.org/framer-motion cache-miss
+31 http fetch GET http://registry.npmjs.org/framer-motion attempt 1 failed with ENOTFOUND
+32 http fetch GET http://registry.npmjs.org/framer-motion attempt 2 failed with ENOTFOUND
+33 http fetch GET http://registry.npmjs.org/framer-motion attempt 3 failed with ENOTFOUND
+34 silly fetch manifest lucide-react@latest
+35 silly packumentCache full:http://registry.npmjs.org/lucide-react cache-miss
+36 http fetch GET http://registry.npmjs.org/lucide-react attempt 1 failed with ENOTFOUND
+37 http fetch GET http://registry.npmjs.org/lucide-react attempt 2 failed with ENOTFOUND
+38 http fetch GET http://registry.npmjs.org/lucide-react attempt 3 failed with ENOTFOUND
+39 silly fetch manifest clsx@latest
+40 silly packumentCache full:http://registry.npmjs.org/clsx cache-miss
+41 http fetch GET http://registry.npmjs.org/clsx attempt 1 failed with ENOTFOUND
+42 http fetch GET http://registry.npmjs.org/clsx attempt 2 failed with ENOTFOUND
+43 http fetch GET http://registry.npmjs.org/clsx attempt 3 failed with ENOTFOUND
+44 silly fetch manifest tailwind-merge@latest
+45 silly packumentCache full:http://registry.npmjs.org/tailwind-merge cache-miss
+46 http fetch GET http://registry.npmjs.org/tailwind-merge attempt 1 failed with ENOTFOUND
+47 http fetch GET http://registry.npmjs.org/tailwind-merge attempt 2 failed with ENOTFOUND
+48 http fetch GET http://registry.npmjs.org/tailwind-merge attempt 3 failed with ENOTFOUND
+49 silly fetch manifest autoprefixer@latest
+50 silly packumentCache full:http://registry.npmjs.org/autoprefixer cache-miss
+51 http fetch GET http://registry.npmjs.org/autoprefixer attempt 1 failed with ENOTFOUND
+52 http fetch GET http://registry.npmjs.org/autoprefixer attempt 2 failed with ENOTFOUND
+53 http fetch GET http://registry.npmjs.org/autoprefixer attempt 3 failed with ENOTFOUND
+54 silly fetch manifest postcss@latest
+55 silly packumentCache full:http://registry.npmjs.org/postcss cache-miss
+56 http fetch GET http://registry.npmjs.org/postcss attempt 1 failed with ENOTFOUND
+57 http fetch GET http://registry.npmjs.org/postcss attempt 2 failed with ENOTFOUND
+58 http fetch GET http://registry.npmjs.org/postcss attempt 3 failed with ENOTFOUND
+59 silly fetch manifest tailwindcss@latest
+60 silly packumentCache full:http://registry.npmjs.org/tailwindcss cache-miss
+61 http fetch GET http://registry.npmjs.org/tailwindcss attempt 1 failed with ENOTFOUND
+62 http fetch GET http://registry.npmjs.org/tailwindcss attempt 2 failed with ENOTFOUND
+63 http fetch GET http://registry.npmjs.org/tailwindcss attempt 3 failed with ENOTFOUND
+64 silly fetch manifest eslint@latest
+65 silly packumentCache full:http://registry.npmjs.org/eslint cache-miss
+66 http fetch GET http://registry.npmjs.org/eslint attempt 1 failed with ENOTFOUND
+67 http fetch GET http://registry.npmjs.org/eslint attempt 2 failed with ENOTFOUND
+68 http fetch GET http://registry.npmjs.org/eslint attempt 3 failed with ENOTFOUND
+69 silly fetch manifest eslint-config-next@latest
+70 silly packumentCache full:http://registry.npmjs.org/eslint-config-next cache-miss
+71 http fetch GET http://registry.npmjs.org/eslint-config-next attempt 1 failed with ENOTFOUND
+72 http fetch GET http://registry.npmjs.org/eslint-config-next attempt 2 failed with ENOTFOUND
+73 http fetch GET http://registry.npmjs.org/eslint-config-next attempt 3 failed with ENOTFOUND
+74 silly placeDep ROOT autoprefixer@ OK for: reelflow@0.1.0 want: latest
+75 silly placeDep ROOT clsx@ OK for: reelflow@0.1.0 want: latest
+76 silly placeDep ROOT eslint@ OK for: reelflow@0.1.0 want: latest
+77 silly placeDep ROOT eslint-config-next@ OK for: reelflow@0.1.0 want: latest
+78 silly placeDep ROOT framer-motion@ OK for: reelflow@0.1.0 want: latest
+79 silly placeDep ROOT lucide-react@ OK for: reelflow@0.1.0 want: latest
+80 silly placeDep ROOT next@ OK for: reelflow@0.1.0 want: latest
+81 silly placeDep ROOT postcss@ OK for: reelflow@0.1.0 want: latest
+82 silly placeDep ROOT react@ OK for: reelflow@0.1.0 want: latest
+83 silly placeDep ROOT react-dom@ OK for: reelflow@0.1.0 want: latest
+84 silly placeDep ROOT tailwind-merge@ OK for: reelflow@0.1.0 want: latest
+85 silly placeDep ROOT tailwindcss@ OK for: reelflow@0.1.0 want: latest
+86 verbose type system
+87 verbose stack FetchError: request to http://registry.npmjs.org/autoprefixer failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+87 verbose stack     at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+87 verbose stack     at ClientRequest.emit (node:events:518:28)
+87 verbose stack     at emitErrorEvent (node:_http_client:104:11)
+87 verbose stack     at _destroy (node:_http_client:898:9)
+87 verbose stack     at onSocketNT (node:_http_client:918:5)
+87 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+88 error code ENOTFOUND
+89 error syscall getaddrinfo
+90 error errno ENOTFOUND
+91 error network request to http://registry.npmjs.org/autoprefixer failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+92 error network This is a problem related to network connectivity.
+92 error network In most cases you are behind a proxy or have bad network settings.
+92 error network
+92 error network If you are behind a proxy, please make sure that the
+92 error network 'proxy' config is set properly.  See: 'npm help config'
+93 silly unfinished npm timer reify 1776875229236
+94 silly unfinished npm timer reify:loadTrees 1776875229237
+95 verbose cwd /Users/arpit/Desktop/tryReel
+96 verbose os Darwin 23.5.0
+97 verbose node v22.17.1
+98 verbose npm  v10.9.2
+99 verbose exit 1
+100 verbose code 1
+101 error A complete log of this run can be found in: /Users/arpit/Desktop/tryReel/.npm-cache/_logs/2026-04-22T16_27_08_923Z-debug-0.log
